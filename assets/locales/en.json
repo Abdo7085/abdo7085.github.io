@@ -454,5 +454,20 @@
   "consent_text": "This site uses cookies to improve your experience.",
   "consent_yes": "Accept",
   "consent_no": "Decline",
-  "consent_manage": "Cookie settings"
+  "consent_manage": "Cookie settings",
+  "home_svc_k": "Services",
+  "home_svc_h": "What we do",
+  "home_svc_lead": "Pick a service and message us on WhatsApp.",
+  "hs_cam": "Security cameras",
+  "hs_cam_d": "Installation, recording and viewing on your phone.",
+  "hs_cam_msg": "Hello S-ELECTRICITY, I would like a quote for security cameras.",
+  "hs_wifi": "Wi-Fi & network",
+  "hs_wifi_d": "Strong Wi-Fi in every room, for homes, offices and cafés.",
+  "hs_wifi_msg": "Hello S-ELECTRICITY, I would like to improve my Wi-Fi.",
+  "hs_smart": "Smart home & KNX",
+  "hs_smart_d": "Lighting, shutters and climate from one app or one switch.",
+  "hs_smart_msg": "Hello S-ELECTRICITY, I would like to ask about a smart home.",
+  "hs_elec": "Electrical installations",
+  "hs_elec_d": "Panels, wiring and lighting.",
+  "hs_elec_msg": "Hello S-ELECTRICITY, I would like to ask about an electrical installation."
 }
