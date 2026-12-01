@@ -83,7 +83,7 @@ SITE_MEDIA = {
 # ffmpeg is needed only when the source or these settings change.
 SITE_VIDEO = {
     # a villa with intercom, lighting and wall panels (Zennio's home film, sound removed)
-    "home-film.mp4": {"max_w": 1280, "crf": 32, "aq_mode": 3,
+    "home-film.mp4": {"max_w": 1280, "crf": 28, "aq_mode": 3,
                       "poster": "home-film-poster.webp", "poster_at": 1.0},
 }
 
