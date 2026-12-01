@@ -22,8 +22,8 @@ from _icons import WA_ICON, ic
 from _lib import LANGS, t
 from _ui import PHONE_TEL, PHONE_TXT, Page, brand_mark, cats_of, data, esc, pimg, ruler, wa
 
-VIDEO = "/assets/example01.mp4"
-POSTER = "/assets/example01-poster.webp"
+VIDEO = "/assets/home-film.mp4"
+POSTER = "/assets/home-film-poster.webp"
 VILLA = "/assets/home/"          # the demo panel's three layers (night base + two light layers)
 
 # The panel's light layers and shutters, as % of the photo (docs/redesign/media/villa-geometry.json)
