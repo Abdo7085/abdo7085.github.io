@@ -884,7 +884,7 @@ body.se-page { --r-lg: 16px; --r-xl: 24px; }
   .se-page .brand-logos a { flex: 0 0 124px; }
 }
 /* Category card (D): light photo on top, black-glass base with a yellow hairline — echoes the header and the D buttons */
-.se-page .tile { position: relative; }
+.se-page .tile { position: relative; grid-template-rows: auto 1fr; }   /* a taller neighbour (two-line title) stretches the text part, never the picture: the yellow line stays on the picture */
 .se-page .tile-n, .se-page .tile-go { display: none; }
 .se-page .tiles { gap: 16px; }
 .se-page .tile { border-radius: 10px; transition: transform .25s var(--ease), box-shadow .25s; }
