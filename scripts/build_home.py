@@ -131,14 +131,6 @@ def plate(p: Page, d, pj, i: int) -> str:
     )
 
 
-def work(p: Page, d) -> str:
-    return ('<section class="sec"><div class="wrap">' + ruler(p.s("sec_field"))
-            + f'<div class="sec-head"><h2 class="h2">{p.e("spa_recent_projects")}</h2>'
-            f'<div class="sec-aside"><p class="lead">{p.e("spa_recent_projects_desc")}</p>'
-            f'<a class="link-arrow" href="{p.base}previous-work.html">{p.e("all_projects")}{ic("arrow")}</a></div></div>'
-            + '<div class="plates">' + "".join(plate(p, d, pj, i) for i, pj in enumerate(d["projects"])) + '</div></div></section>')
-
-
 def panel(p: Page) -> str:
     up = chev("m6 15 6-6 6 6")
     down = chev("m6 9 6 6 6-6")
@@ -238,7 +230,7 @@ def home(lang: str) -> str:
     p, d = Page(lang), data()
     # the film and the brand strip share the first screen exactly, on any screen size
     return ('<div class="first-screen">' + hero(p, d) + strip(p, d) + '</div>' + services(p)
-            + demo(p) + tiles(p, d) + work(p, d) + method(p) + faq(p) + contact(p))
+            + method(p) + demo(p) + tiles(p, d) + faq(p) + contact(p))
 
 
 if __name__ == "__main__":
