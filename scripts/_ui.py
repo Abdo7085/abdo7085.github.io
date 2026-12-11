@@ -19,7 +19,9 @@ WHATSAPP = "212660255573"
 PHONE_TEL = "+212660255573"
 PHONE_TXT = "+212 660-255573"
 # the shop, as on its Google Business Profile
-ADDRESS = "Résidence Manarat Achamal, Bloc A, Gharrabo, Tétouan 93000"
+ADDRESS = {"en": "Manarat Achamal Residence, Building A, Gharrabo, Tetouan 93000",
+           "fr": "Résidence Manarat Achamal, Bloc A, Gharrabo, Tétouan 93000",
+           "ar": "إقامة منارة الشمال، العمارة A، غرابو، تطوان 93000"}
 GEO = (35.594454, -5.3593182)
 MAP_URL = "https://maps.google.com/?cid=3199203773890870271"
 

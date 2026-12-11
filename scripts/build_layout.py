@@ -206,7 +206,7 @@ def footer(lang: str, s: dict, tax) -> str:
         f'<li>{ic("phone")}<a href="tel:{PHONE_TEL}" dir="ltr">{PHONE_TXT}</a></li>'
         f'<li>{WA_ICON}<a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">{esc(s["spa_cta_whatsapp"])}</a></li>'
         f'<li>{ic("mail")}<a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a></li>'
-        f'<li>{ic("pin")}<a href="{MAP_URL}" target="_blank" rel="noopener" dir="ltr">{esc(ADDRESS)}</a></li>'
+        f'<li>{ic("pin")}<a href="{MAP_URL}" target="_blank" rel="noopener">{esc(ADDRESS[lang])}</a></li>'
         '</ul></div>'
         '</div>'
         f'<div class="ftr-base"><span>{esc(s["spa_copyright"])}</span>'

@@ -232,7 +232,7 @@ def visit(p: Page) -> str:
     return ('<div class="visit" id="visit">'
             f'<iframe class="visit-map" src="{esc(src)}" title="{p.e("visit_map")}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
             f'<div class="visit-copy"><span class="kicker">{p.e("visit_k")}</span><h2 class="h3">{p.e("visit_h")}</h2>'
-            f'<p dir="ltr">{ic("pin")}{esc(ADDRESS)}</p>'
+            f'<p>{ic("pin")}{esc(ADDRESS[p.lang])}</p>'
             f'<a class="btn btn-line" href="{MAP_URL}" target="_blank" rel="noopener">{p.e("visit_open")}</a></div></div>')
 
 
