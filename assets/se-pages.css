@@ -448,6 +448,14 @@ body.se-page {
 .se-page .cta-side { display: grid; gap: 10px; min-width: 250px; }
 .se-page .readout { display: block; text-align: center; font-family: var(--f-disp); font-weight: 700; font-size: 24px; letter-spacing: .04em; color: var(--y); }
 .se-page .cta-copy { max-width: 640px; }
+/* the shop on a map, under the contact card (homepage) */
+.se-page .visit { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); margin-top: 16px; border: 1px solid var(--line); border-radius: var(--r-xl); overflow: hidden; background: var(--white); box-shadow: var(--shadow-sm); }
+.se-page .visit-map { display: block; width: 100%; height: 100%; min-height: 300px; border: 0; }
+.se-page .visit-copy { display: grid; align-content: center; justify-items: start; gap: 12px; padding: clamp(22px, 3vw, 36px); }
+.se-page .visit-copy h2 { margin: 0; color: var(--ink); }
+.se-page .visit-copy p { display: flex; gap: 8px; align-items: flex-start; margin: 0; color: var(--ink-soft); }
+.se-page .visit-copy p svg { flex: none; width: 18px; height: 18px; margin-top: 3px; color: var(--ink); }
+@media (max-width: 760px) { .se-page .visit { grid-template-columns: 1fr; } .se-page .visit-map { min-height: 240px; } }
 @media (max-width: 820px) {
   .se-page .cta { grid-template-columns: 1fr; }
   .se-page .cta-side { min-width: 0; }

@@ -20,7 +20,7 @@ import json
 
 from _icons import WA_ICON, ic
 from _lib import LANGS, t
-from _ui import PHONE_TEL, PHONE_TXT, Page, brand_mark, cats_of, data, esc, pimg, ruler, wa
+from _ui import ADDRESS, GEO, MAP_URL, PHONE_TEL, PHONE_TXT, Page, brand_mark, cats_of, data, esc, pimg, ruler, wa
 
 VIDEO = "/assets/home-film.mp4"
 POSTER = "/assets/home-film-poster.webp"
@@ -216,21 +216,31 @@ def faq(p: Page) -> str:
             + f'<div class="faq">{qa}</div></div></div></section>')
 
 
-def contact(p: Page) -> str:
+def contact(p: Page, shop: bool = False) -> str:   # shop: the map under it (homepage only)
     return ('<section class="wrap sec-tight"><div class="cta">'
             f'<div class="cta-copy"><span class="kicker">{p.e("ticket_kicker")}</span>'
             f'<h2 class="h2">{p.e("spa_need_custom")}</h2><p>{p.e("spa_team")}</p></div>'
             '<div class="cta-side">' + wizard_btn(p).replace(ic("arrow", "flip"), "")
             + f'<a class="btn btn-line" href="{wa()}" target="_blank" rel="noopener">{WA_ICON}{p.e("spa_cta_whatsapp")}</a>'
             f'<a class="readout" href="tel:{PHONE_TEL}" dir="ltr">{PHONE_TXT}</a>'
-            '</div></div></section>')
+            '</div></div>' + (visit(p) if shop else '') + '</section>')
+
+
+def visit(p: Page) -> str:
+    # the shop on a map; the frame loads only when it is scrolled near
+    src = f"https://www.google.com/maps?q={GEO[0]},{GEO[1]}&z=16&hl={p.lang}&output=embed"
+    return ('<div class="visit" id="visit">'
+            f'<iframe class="visit-map" src="{esc(src)}" title="{p.e("visit_map")}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
+            f'<div class="visit-copy"><span class="kicker">{p.e("visit_k")}</span><h2 class="h3">{p.e("visit_h")}</h2>'
+            f'<p dir="ltr">{ic("pin")}{esc(ADDRESS)}</p>'
+            f'<a class="btn btn-line" href="{MAP_URL}" target="_blank" rel="noopener">{p.e("visit_open")}</a></div></div>')
 
 
 def home(lang: str) -> str:
     p, d = Page(lang), data()
     # the film and the brand strip share the first screen exactly, on any screen size
     return ('<div class="first-screen">' + hero(p, d) + strip(p, d) + '</div>' + services(p)
-            + method(p) + demo(p) + tiles(p, d) + faq(p) + contact(p))
+            + method(p) + demo(p) + tiles(p, d) + faq(p) + contact(p, shop=True))
 
 
 if __name__ == "__main__":

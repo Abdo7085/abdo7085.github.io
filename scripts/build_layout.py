@@ -46,6 +46,7 @@ import build_project_pages
 import build_protocol_pages
 from _icons import WA_ICON, ic
 from _lib import ROOT, LANGS, load_locale, load_taxonomy, t
+from _ui import ADDRESS, MAP_URL, PHONE_TEL, PHONE_TXT, WHATSAPP   # one place for the contact details
 
 # Pages whose content is still drawn by the React bundle or has its own layout, until their wave
 SKIP: set = set()
@@ -76,9 +77,6 @@ def content_for(suffix: str):
     return None
 
 
-PHONE_TEL = "+212660255573"
-PHONE_TXT = "+212 660-255573"
-WHATSAPP = "212660255573"
 EMAIL = "support@smartelectricity.ma"
 
 BUNDLE_JS = re.compile(r'[ \t]*<script type="module" crossorigin src="/assets/index-[\w-]+\.js"></script>\n?')
@@ -208,7 +206,7 @@ def footer(lang: str, s: dict, tax) -> str:
         f'<li>{ic("phone")}<a href="tel:{PHONE_TEL}" dir="ltr">{PHONE_TXT}</a></li>'
         f'<li>{WA_ICON}<a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">{esc(s["spa_cta_whatsapp"])}</a></li>'
         f'<li>{ic("mail")}<a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a></li>'
-        f'<li>{ic("pin")}<span>{esc(s["ftr_location"])}</span></li>'
+        f'<li>{ic("pin")}<a href="{MAP_URL}" target="_blank" rel="noopener" dir="ltr">{esc(ADDRESS)}</a></li>'
         '</ul></div>'
         '</div>'
         f'<div class="ftr-base"><span>{esc(s["spa_copyright"])}</span>'
