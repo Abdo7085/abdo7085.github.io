@@ -825,6 +825,22 @@
    "height": 988
   }
  ],
+ "weinzierl-knx-ip-interface-732-secure": [
+  {
+   "src": "/assets/products/weinzierl-knx-ip-interface-732-secure-459.webp",
+   "srcset": "/assets/products/weinzierl-knx-ip-interface-732-secure-400.webp 400w, /assets/products/weinzierl-knx-ip-interface-732-secure-459.webp 459w",
+   "width": 459,
+   "height": 896
+  }
+ ],
+ "weinzierl-knx-ip-router-752-secure": [
+  {
+   "src": "/assets/products/weinzierl-knx-ip-router-752-secure-489.webp",
+   "srcset": "/assets/products/weinzierl-knx-ip-router-752-secure-400.webp 400w, /assets/products/weinzierl-knx-ip-router-752-secure-489.webp 489w",
+   "width": 489,
+   "height": 957
+  }
+ ],
  "weinzierl-knx-usb-interface-312-1": [
   {
    "src": "/assets/products/weinzierl-knx-usb-interface-312-1-331.webp",

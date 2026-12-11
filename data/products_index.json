@@ -1406,6 +1406,60 @@
     }
   },
   {
+    "id": "weinzierl-knx-ip-interface-732-secure",
+    "brand": "Weinzierl",
+    "technology": [
+      "KNX",
+      "LAN"
+    ],
+    "product_type": "IP Interface",
+    "installation": "DIN Rail mounting",
+    "title": {
+      "en": "Weinzierl KNX IP Interface 732 secure",
+      "fr": "Interface IP KNX Weinzierl 732 secure",
+      "ar": "واجهة KNX IP من Weinzierl 732 secure"
+    },
+    "short_description": {
+      "en": "Encrypted network interface for programming KNX installations.",
+      "fr": "Interface réseau chiffrée pour programmer les installations KNX.",
+      "ar": "واجهة شبكة مشفّرة لبرمجة تركيبات KNX."
+    },
+    "category": "system",
+    "image": {
+      "src": "/assets/products/weinzierl-knx-ip-interface-732-secure-459.webp",
+      "srcset": "/assets/products/weinzierl-knx-ip-interface-732-secure-400.webp 400w, /assets/products/weinzierl-knx-ip-interface-732-secure-459.webp 459w",
+      "width": 459,
+      "height": 896
+    }
+  },
+  {
+    "id": "weinzierl-knx-ip-router-752-secure",
+    "brand": "Weinzierl",
+    "technology": [
+      "KNX",
+      "LAN"
+    ],
+    "product_type": "IP Interface",
+    "installation": "DIN Rail mounting",
+    "title": {
+      "en": "Weinzierl KNX IP Router 752 secure",
+      "fr": "Routeur IP KNX Weinzierl 752 secure",
+      "ar": "راوتر KNX IP من Weinzierl 752 secure"
+    },
+    "short_description": {
+      "en": "Secure IP router linking KNX lines over the network.",
+      "fr": "Routeur IP sécurisé reliant les lignes KNX par le réseau.",
+      "ar": "راوتر IP آمن يربط خطوط KNX عبر الشبكة."
+    },
+    "category": "system",
+    "image": {
+      "src": "/assets/products/weinzierl-knx-ip-router-752-secure-489.webp",
+      "srcset": "/assets/products/weinzierl-knx-ip-router-752-secure-400.webp 400w, /assets/products/weinzierl-knx-ip-router-752-secure-489.webp 489w",
+      "width": 489,
+      "height": 957
+    }
+  },
+  {
     "id": "weinzierl-knx-usb-interface-312-1",
     "brand": "Weinzierl",
     "technology": [

@@ -199,6 +199,14 @@
   "fp": "de807e73633ac426f2bab9f5348e1880825c43c8:8f1c548d8227",
   "out": "assets/og/products/sonoff-zbmini-extreme-l2.jpg"
  },
+ "og/products/weinzierl-knx-ip-interface-732-secure": {
+  "fp": "e03b59807d26522d6905f7056d5a3c3f5f991d3e:8f1c548d8227",
+  "out": "assets/og/products/weinzierl-knx-ip-interface-732-secure.jpg"
+ },
+ "og/products/weinzierl-knx-ip-router-752-secure": {
+  "fp": "2c380b07437abd13d0d5e6cab7f0b0462cefec1d:8f1c548d8227",
+  "out": "assets/og/products/weinzierl-knx-ip-router-752-secure.jpg"
+ },
  "og/products/weinzierl-knx-usb-interface-312-1": {
   "fp": "6757be2f0314ddc4f32f9779c0f735d8b181c816:8f1c548d8227",
   "out": "assets/og/products/weinzierl-knx-usb-interface-312-1.jpg"
@@ -2382,6 +2390,36 @@
     "/assets/products/sonoff-zbmini-extreme-1130.webp",
     1130,
     956
+   ]
+  ]
+ },
+ "products/weinzierl-knx-ip-interface-732-secure.png": {
+  "fp": "e03b59807d26522d6905f7056d5a3c3f5f991d3e:15da7822039a",
+  "variants": [
+   [
+    "/assets/products/weinzierl-knx-ip-interface-732-secure-400.webp",
+    400,
+    781
+   ],
+   [
+    "/assets/products/weinzierl-knx-ip-interface-732-secure-459.webp",
+    459,
+    896
+   ]
+  ]
+ },
+ "products/weinzierl-knx-ip-router-752-secure.png": {
+  "fp": "2c380b07437abd13d0d5e6cab7f0b0462cefec1d:15da7822039a",
+  "variants": [
+   [
+    "/assets/products/weinzierl-knx-ip-router-752-secure-400.webp",
+    400,
+    783
+   ],
+   [
+    "/assets/products/weinzierl-knx-ip-router-752-secure-489.webp",
+    489,
+    957
    ]
   ]
  },

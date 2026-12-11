@@ -1,0 +1,79 @@
+{
+  "id": "weinzierl-knx-ip-router-752-secure",
+  "brand": "Weinzierl",
+  "technology": [
+    "KNX",
+    "LAN"
+  ],
+  "product_type": "IP Interface",
+  "installation": "DIN Rail mounting",
+  "title": {
+    "en": "Weinzierl KNX IP Router 752 secure",
+    "fr": "Routeur IP KNX Weinzierl 752 secure",
+    "ar": "راوتر KNX IP من Weinzierl 752 secure"
+  },
+  "short_description": {
+    "en": "Secure IP router linking KNX lines over the network.",
+    "fr": "Routeur IP sécurisé reliant les lignes KNX par le réseau.",
+    "ar": "راوتر IP آمن يربط خطوط KNX عبر الشبكة."
+  },
+  "description": {
+    "en": "The Weinzierl KNX IP Router 752 secure joins the separate KNX lines of a large home or building over the computer network, which acts as a fast backbone between floors, buildings or electrical panels. It only passes on the messages each line needs, which keeps traffic on every line light and the system responsive, and it can link an ordinary KNX line to an encrypted, secure network backbone. The same device also works as an encrypted programming interface, so the installation can be programmed and checked from anywhere on the network or remotely, with up to eight connections at once. It takes a single narrow module in the panel and is powered by the KNX bus.",
+    "fr": "Le routeur IP KNX Weinzierl 752 secure relie les différentes lignes KNX d'une grande maison ou d'un bâtiment par le réseau informatique, qui sert de colonne vertébrale rapide entre étages, bâtiments ou tableaux électriques. Il ne transmet que les messages dont chaque ligne a besoin, ce qui allège le trafic sur chaque ligne et garde le système réactif, et il peut raccorder une ligne KNX ordinaire à un réseau principal chiffré et sécurisé. Le même appareil sert aussi d'interface de programmation chiffrée : l'installation peut être programmée et vérifiée depuis n'importe quel point du réseau ou à distance, avec jusqu'à huit connexions simultanées. Il n'occupe qu'un seul module étroit dans le tableau et s'alimente sur le bus KNX.",
+    "ar": "يربط راوتر Weinzierl KNX IP 752 secure خطوط KNX المنفصلة في منزل كبير أو مبنى عبر شبكة الحاسوب، التي تصبح عموداً فقرياً سريعاً بين الطوابق أو المباني أو اللوحات الكهربائية. لا يمرّر إلا الرسائل التي يحتاجها كل خط، فيبقى الضغط خفيفاً على كل خط ويظلّ النظام سريع الاستجابة، ويمكنه ربط خط KNX عادي بشبكة رئيسية مشفّرة وآمنة. ويعمل الجهاز نفسه أيضاً كواجهة برمجة مشفّرة، فيمكن برمجة التركيبة وفحصها من أي نقطة في الشبكة أو عن بُعد، مع حتى ثمانية اتصالات في الوقت نفسه. يشغل وحدة واحدة ضيّقة في اللوحة ويتغذّى من ناقل KNX."
+  },
+  "specs": {
+    "en": {
+      "Function": "KNXnet/IP router (line/area coupler over IP) + tunneling interface",
+      "Security": "KNX IP Secure (AES-128), can be switched on/off in ETS",
+      "Connections": "Up to 8 simultaneous tunneling connections",
+      "Filter table": "Extended, main groups 0–31; buffer up to 150 telegrams",
+      "Ethernet": "RJ45, 100BaseT (100 Mbit/s)",
+      "Internet protocols": "ARP, ICMP, IGMP, UDP/IP, TCP/IP, DHCP, AutoIP",
+      "KNX": "IP/TP, KNXnet/IP Routing and Tunneling, long frames",
+      "Supply": "From KNX bus, approx. 20 mA",
+      "Controls": "2 buttons, 3 multicolour LEDs, programming button",
+      "Mounting": "DIN rail, 1 module (18 mm)",
+      "ETS compatibility": "ETS5 / ETS6"
+    },
+    "fr": {
+      "Fonction": "Routeur KNXnet/IP (coupleur de ligne/zone via IP) + interface tunneling",
+      "Sécurité": "KNX IP Secure (AES-128), activable/désactivable dans ETS",
+      "Connexions": "Jusqu'à 8 connexions tunneling simultanées",
+      "Table de filtrage": "Étendue, groupes principaux 0–31 ; mémoire jusqu'à 150 télégrammes",
+      "Ethernet": "RJ45, 100BaseT (100 Mbit/s)",
+      "Protocoles Internet": "ARP, ICMP, IGMP, UDP/IP, TCP/IP, DHCP, AutoIP",
+      "KNX": "IP/TP, KNXnet/IP Routing et Tunneling, télégrammes longs",
+      "Alimentation": "Par le bus KNX, env. 20 mA",
+      "Commandes": "2 boutons, 3 LEDs multicolores, bouton de programmation",
+      "Montage": "Rail DIN, 1 module (18 mm)",
+      "Compatibilité ETS": "ETS5 / ETS6"
+    },
+    "ar": {
+      "الوظيفة": "راوتر KNXnet/IP (رابط خطوط/مناطق عبر IP) + واجهة tunneling",
+      "الأمان": "KNX IP Secure (AES-128)، تفعيل/إيقاف من ETS",
+      "الاتصالات": "حتى 8 اتصالات tunneling متزامنة",
+      "جدول الترشيح": "موسّع، المجموعات الرئيسية 0–31؛ ذاكرة حتى 150 رسالة",
+      "Ethernet": "RJ45، 100BaseT (100 Mbit/s)",
+      "بروتوكولات الإنترنت": "ARP، ICMP، IGMP، UDP/IP، TCP/IP، DHCP، AutoIP",
+      "KNX": "IP/TP، KNXnet/IP Routing و Tunneling، Long frames",
+      "التغذية": "من ناقل KNX، حوالي 20mA",
+      "أزرار التحكم": "زرّان، 3 مؤشرات LED متعددة الألوان، زر البرمجة",
+      "التركيب": "سكة DIN، وحدة واحدة (18 مم)",
+      "توافق ETS": "ETS5 / ETS6"
+    }
+  },
+  "images": [
+    "weinzierl-knx-ip-router-752-secure.png"
+  ],
+  "files": [
+    {
+      "name": "Datasheet (PDF)",
+      "url": "https://weinzierl.de/images/download/products/752/weinzierl-752-knx-ip-router-secure-5249-datasheet-en.pdf"
+    },
+    {
+      "name": "Product Manual (PDF)",
+      "url": "https://weinzierl.de/images/download/products/752/weinzierl-752-knx-ip-router-secure-5249-manual-en.pdf"
+    }
+  ]
+}

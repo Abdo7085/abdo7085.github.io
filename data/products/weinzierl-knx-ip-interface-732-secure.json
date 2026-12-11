@@ -1,0 +1,76 @@
+{
+  "id": "weinzierl-knx-ip-interface-732-secure",
+  "brand": "Weinzierl",
+  "technology": [
+    "KNX",
+    "LAN"
+  ],
+  "product_type": "IP Interface",
+  "installation": "DIN Rail mounting",
+  "title": {
+    "en": "Weinzierl KNX IP Interface 732 secure",
+    "fr": "Interface IP KNX Weinzierl 732 secure",
+    "ar": "واجهة KNX IP من Weinzierl 732 secure"
+  },
+  "short_description": {
+    "en": "Encrypted network interface for programming KNX installations.",
+    "fr": "Interface réseau chiffrée pour programmer les installations KNX.",
+    "ar": "واجهة شبكة مشفّرة لبرمجة تركيبات KNX."
+  },
+  "description": {
+    "en": "The Weinzierl KNX IP Interface 732 secure connects the KNX bus to the home network, so the installation can be programmed and checked from any point on the network — or remotely over the internet — instead of plugging a cable into the panel. The connection between the computer and the interface is encrypted, which stops anyone without the key from reaching the system; this protection can be switched on or off when the project is set up. Up to eight connections can be open at the same time, so programming software and a visualisation can share it. It takes a single narrow module in the panel and draws its power from the KNX bus, and its buttons and coloured LEDs make local diagnosis quick.",
+    "fr": "L'interface IP KNX Weinzierl 732 secure relie le bus KNX au réseau de la maison : l'installation peut être programmée et vérifiée depuis n'importe quel point du réseau — ou à distance via Internet — au lieu de brancher un câble dans le tableau. La liaison entre l'ordinateur et l'interface est chiffrée, ce qui empêche toute personne sans la clé d'accéder au système ; cette protection peut être activée ou désactivée lors de la configuration du projet. Jusqu'à huit connexions peuvent être ouvertes en même temps, si bien que le logiciel de programmation et une visualisation peuvent l'utiliser ensemble. Elle n'occupe qu'un seul module étroit dans le tableau, s'alimente sur le bus KNX, et ses boutons et LEDs de couleur facilitent le diagnostic sur place.",
+    "ar": "تربط واجهة Weinzierl KNX IP 732 secure ناقل KNX بشبكة المنزل، فيمكن برمجة التركيبة وفحصها من أي نقطة في الشبكة — أو عن بُعد عبر الإنترنت — بدل توصيل كابل في اللوحة. الاتصال بين الحاسوب والواجهة مشفّر، فلا يستطيع من لا يملك المفتاح الوصول إلى النظام، ويمكن تفعيل هذه الحماية أو إيقافها عند إعداد المشروع. تسمح بفتح حتى ثمانية اتصالات في الوقت نفسه، فيمكن لبرنامج البرمجة ولواجهة عرض أن يستعملاها معاً. تشغل وحدة واحدة ضيّقة في اللوحة وتتغذّى من ناقل KNX، وتسهّل أزرارها ومؤشراتها الملوّنة التشخيص في الموقع."
+  },
+  "specs": {
+    "en": {
+      "Function": "KNXnet/IP tunneling interface (LAN ↔ KNX TP)",
+      "Security": "KNX IP Secure (AES-128), can be switched on/off in ETS",
+      "Connections": "Up to 8 simultaneous tunneling connections",
+      "Ethernet": "RJ45, 100BaseT (100 Mbit/s)",
+      "Internet protocols": "ARP, ICMP, IGMP, UDP/IP, TCP/IP, DHCP, AutoIP",
+      "KNX": "TP, long frames, Tunneling V2",
+      "Supply": "From KNX bus, approx. 20 mA",
+      "Controls": "2 buttons, 3 multicolour LEDs, programming button",
+      "Mounting": "DIN rail, 1 module (18 mm)",
+      "ETS compatibility": "ETS5 / ETS6"
+    },
+    "fr": {
+      "Fonction": "Interface tunneling KNXnet/IP (LAN ↔ KNX TP)",
+      "Sécurité": "KNX IP Secure (AES-128), activable/désactivable dans ETS",
+      "Connexions": "Jusqu'à 8 connexions tunneling simultanées",
+      "Ethernet": "RJ45, 100BaseT (100 Mbit/s)",
+      "Protocoles Internet": "ARP, ICMP, IGMP, UDP/IP, TCP/IP, DHCP, AutoIP",
+      "KNX": "TP, télégrammes longs, Tunneling V2",
+      "Alimentation": "Par le bus KNX, env. 20 mA",
+      "Commandes": "2 boutons, 3 LEDs multicolores, bouton de programmation",
+      "Montage": "Rail DIN, 1 module (18 mm)",
+      "Compatibilité ETS": "ETS5 / ETS6"
+    },
+    "ar": {
+      "الوظيفة": "واجهة KNXnet/IP tunneling (LAN ↔ KNX TP)",
+      "الأمان": "KNX IP Secure (AES-128)، تفعيل/إيقاف من ETS",
+      "الاتصالات": "حتى 8 اتصالات tunneling متزامنة",
+      "Ethernet": "RJ45، 100BaseT (100 Mbit/s)",
+      "بروتوكولات الإنترنت": "ARP، ICMP، IGMP، UDP/IP، TCP/IP، DHCP، AutoIP",
+      "KNX": "TP، Long frames، Tunneling V2",
+      "التغذية": "من ناقل KNX، حوالي 20mA",
+      "أزرار التحكم": "زرّان، 3 مؤشرات LED متعددة الألوان، زر البرمجة",
+      "التركيب": "سكة DIN، وحدة واحدة (18 مم)",
+      "توافق ETS": "ETS5 / ETS6"
+    }
+  },
+  "images": [
+    "weinzierl-knx-ip-interface-732-secure.png"
+  ],
+  "files": [
+    {
+      "name": "Datasheet (PDF)",
+      "url": "https://weinzierl.de/images/download/products/732/weinzierl-732-knx-ip-interface-secure-5248-datasheet-en.pdf"
+    },
+    {
+      "name": "Product Manual (PDF)",
+      "url": "https://weinzierl.de/images/download/products/732/weinzierl-732-knx-ip-interface-secure-5248-manual-en.pdf"
+    }
+  ]
+}

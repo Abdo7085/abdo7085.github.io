@@ -36,7 +36,7 @@
   "lastmod": "2026-07-25"
  },
  "brand:weinzierl": {
-  "hash": "e1911592414bcb09",
+  "hash": "6b1d9c9e4a89f1d5",
   "lastmod": "2026-12-11"
  },
  "brand:zennio": {
@@ -48,11 +48,11 @@
   "lastmod": "2026-12-11"
  },
  "page:brands.html": {
-  "hash": "b3657cee15406b19",
+  "hash": "4d9b15c5cfa73d9e",
   "lastmod": "2026-12-11"
  },
  "page:index.html": {
-  "hash": "3a73ca6f46617252",
+  "hash": "134b500059970755",
   "lastmod": "2026-12-11"
  },
  "page:previous-work.html": {
@@ -60,11 +60,11 @@
   "lastmod": "2026-12-11"
  },
  "page:products.html": {
-  "hash": "de2c2de686dd80f1",
+  "hash": "b20b7236ac14713d",
   "lastmod": "2026-12-11"
  },
  "page:protocols.html": {
-  "hash": "b15bf57d484cadd1",
+  "hash": "78595a9cf42bee39",
   "lastmod": "2026-12-11"
  },
  "product:dahua-vth2421fb-fw-ip-indoor-monitor": {
@@ -267,6 +267,14 @@
   "hash": "5de4bb95220d55d3",
   "lastmod": "2026-11-15"
  },
+ "product:weinzierl-knx-ip-interface-732-secure": {
+  "hash": "9b50407e2bf765ac",
+  "lastmod": "2026-12-11"
+ },
+ "product:weinzierl-knx-ip-router-752-secure": {
+  "hash": "f7d454527d7e1f06",
+  "lastmod": "2026-12-11"
+ },
  "product:weinzierl-knx-usb-interface-312-1": {
   "hash": "ffaa9dfef93e71da",
   "lastmod": "2026-12-11"
@@ -428,12 +436,12 @@
   "lastmod": "2026-11-21"
  },
  "protocol:knx": {
-  "hash": "b4e5d37b2d24f08f",
+  "hash": "93a796ac9eaab6a8",
   "lastmod": "2026-12-11"
  },
  "protocol:lan": {
-  "hash": "eefb551f1cf35a40",
-  "lastmod": "2026-11-21"
+  "hash": "cb6bcd236cba370b",
+  "lastmod": "2026-12-11"
  },
  "protocol:matter": {
   "hash": "4ed3ef4fcc8294fe",
