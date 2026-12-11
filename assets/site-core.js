@@ -111,7 +111,7 @@
 
   // ---------------- Quote / contact over WhatsApp ----------------
 
-  var WHATSAPP_NUMBER = '212654132112';
+  var WHATSAPP_NUMBER = '212660255573';
   function whatsapp(text) {
     return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
   }

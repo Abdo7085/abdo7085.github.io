@@ -15,9 +15,9 @@ from urllib.parse import quote
 from _icons import ic
 from _lib import ROOT, load_locale, load_taxonomy, t
 
-WHATSAPP = "212654132112"
-PHONE_TEL = "+212654132112"
-PHONE_TXT = "+212 654-132112"
+WHATSAPP = "212660255573"
+PHONE_TEL = "+212660255573"
+PHONE_TXT = "+212 660-255573"
 
 # Counted nouns. Arabic: 1 / 2 / 3–10 / 11+
 NOUNS = {

@@ -66,8 +66,8 @@
   var V = new URLSearchParams(location.search).get('v');
   if (VARS.indexOf(V) < 0) V = 'd'; // D adopted 2026-11-19; ?v=a|b|c still opens the old variants
 
-  var WHATSAPP = '212654132112';
-  var PHONE = '+212 654-132112';
+  var WHATSAPP = '212660255573';
+  var PHONE = '+212 660-255573';
 
   /* ───────────── Strings only the redesign needs ───────────── */
   var P = {
@@ -528,7 +528,7 @@
         '</ul></div>' +
         '<div><h4>' + esc(s('ftr_catalogue')) + '</h4><ul>' + cats + '</ul></div>' +
         '<div><h4>' + esc(s('spa_contact')) + '</h4><ul class="ftr-contact">' +
-          '<li>' + ic('phone') + '<a href="tel:+212654132112" dir="ltr">' + PHONE + '</a></li>' +
+          '<li>' + ic('phone') + '<a href="tel:+212660255573" dir="ltr">' + PHONE + '</a></li>' +
           '<li>' + WA_ICON.replace('<svg', '<svg width="16" height="16"') + '<a href="https://wa.me/' + WHATSAPP + '" target="_blank" rel="noopener">' + esc(s('spa_cta_whatsapp')) + '</a></li>' +
           '<li>' + ic('pin') + '<span>' + esc(s('ftr_location')) + '</span></li>' +
         '</ul></div>' +
@@ -544,7 +544,7 @@
       '<div class="cta-side">' +
         '<button class="btn btn-primary" type="button" data-open-wizard>' + esc(s('spa_cta_find_solution')) + '</button>' +
         '<a class="btn btn-line" href="https://wa.me/' + WHATSAPP + '" target="_blank" rel="noopener">' + WA_ICON + esc(s('spa_cta_whatsapp')) + '</a>' +
-        '<a class="readout" href="tel:+212654132112" dir="ltr">' + PHONE + '</a>' +
+        '<a class="readout" href="tel:+212660255573" dir="ltr">' + PHONE + '</a>' +
       '</div></div></section>';
   }
 
@@ -1446,7 +1446,7 @@
           '<input id="nf-q" name="q" type="search" placeholder="' + esc(s('nf_search')) + '"></form>' +
         '<div class="nf-links">' + links.map(function (l) { return '<a href="' + esc(l[1]) + '">' + esc(s(l[0])) + ic('arrow', 'flip') + '</a>'; }).join('') + '</div>' +
         '<div class="actions" style="margin-block-start:22px"><a class="btn btn-primary" href="' + esc(href('index.html')) + '">' + esc(s('go_home')) + '</a>' +
-          '<a class="btn btn-line" href="tel:+212654132112">' + ic('phone') + '<span dir="ltr">' + PHONE + '</span></a></div>' +
+          '<a class="btn btn-line" href="tel:+212660255573">' + ic('phone') + '<span dir="ltr">' + PHONE + '</span></a></div>' +
       '</div></section></div>');
   }
 

@@ -207,7 +207,7 @@
         empty.className = 'empty';
         empty.innerHTML = PLUG + '<h3 class="h3">' + esc(s('empty_title')) + '</h3><p>' + esc(s('empty_text')) + '</p>' +
           '<div class="actions" style="justify-content:center"><button class="btn btn-primary" type="button" data-clear>' + esc(s('clear_all')) + '</button>' +
-          '<a class="btn btn-line" href="https://wa.me/212654132112" target="_blank" rel="noopener">' + D.wa + esc(s('ask_whatsapp')) + '</a></div>';
+          '<a class="btn btn-line" href="https://wa.me/212660255573" target="_blank" rel="noopener">' + D.wa + esc(s('ask_whatsapp')) + '</a></div>';
         grid.parentNode.insertBefore(empty, grid);
       }
       empty.hidden = false;

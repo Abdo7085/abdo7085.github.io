@@ -76,9 +76,9 @@ def content_for(suffix: str):
     return None
 
 
-PHONE_TEL = "+212654132112"
-PHONE_TXT = "+212 654-132112"
-WHATSAPP = "212654132112"
+PHONE_TEL = "+212660255573"
+PHONE_TXT = "+212 660-255573"
+WHATSAPP = "212660255573"
 EMAIL = "support@smartelectricity.ma"
 
 BUNDLE_JS = re.compile(r'[ \t]*<script type="module" crossorigin src="/assets/index-[\w-]+\.js"></script>\n?')
