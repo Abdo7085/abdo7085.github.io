@@ -43,7 +43,8 @@ MONTHS = {
 }
 CITY = {"Tetouan, Morocco": {"fr": "Tétouan, Maroc", "ar": "تطوان، المغرب"}}
 COUNTRIES = {"Spain": {"fr": "Espagne", "ar": "إسبانيا"}, "Turkey": {"fr": "Turquie", "ar": "تركيا"},
-             "Bulgaria": {"fr": "Bulgarie", "ar": "بلغاريا"}, "China": {"fr": "Chine", "ar": "الصين"}}
+             "Bulgaria": {"fr": "Bulgarie", "ar": "بلغاريا"}, "China": {"fr": "Chine", "ar": "الصين"},
+             "Germany": {"fr": "Allemagne", "ar": "ألمانيا"}}
 
 
 def esc(v) -> str:
