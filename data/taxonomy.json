@@ -65,6 +65,7 @@
       "types": [
         { "id": "Power Supply", "label": { "en": "Power Supply", "fr": "Alimentation", "ar": "مزود طاقة" } },
         { "id": "IP Interface", "label": { "en": "KNX IP Interface & Router", "fr": "Interface & routeur IP KNX", "ar": "واجهة وراوتر KNX IP" } },
+        { "id": "USB Interface", "label": { "en": "KNX USB Interface", "fr": "Interface USB KNX", "ar": "واجهة KNX USB" } },
         { "id": "Line Coupler", "label": { "en": "Line Coupler", "fr": "Coupleur de ligne", "ar": "رابط خطوط KNX" } },
         { "id": "Universal Interface", "label": { "en": "Universal Interface", "fr": "Interface universelle", "ar": "واجهة عامة" } },
         { "id": "Gateway", "label": { "en": "Gateway", "fr": "Passerelle", "ar": "بوابة شبكة" } },

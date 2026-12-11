@@ -1,0 +1,17 @@
+{
+  "id": "weinzierl",
+  "brand": "Weinzierl",
+  "country_of_origin": "Germany",
+  "website": "https://weinzierl.de",
+  "logo": "/assets/brands/weinzierl.svg",
+  "tagline": {
+    "en": "KNX interfaces, gateways and system devices, developed and made in Germany.",
+    "fr": "Interfaces, passerelles et appareils système KNX, développés et fabriqués en Allemagne.",
+    "ar": "واجهات وبوابات وأجهزة نظام KNX، تطوير وتصنيع ألماني."
+  },
+  "description": {
+    "en": "Weinzierl Engineering is a German company based in Burgkirchen an der Alz, Bavaria, that develops, produces and markets software and hardware for building system technology, with KNX at its core. Its range covers the system devices every KNX installation relies on — USB and IP interfaces, IP routers and line couplers — together with gateways that open the KNX bus to other systems, actuators and push buttons. Beyond its own products, Weinzierl supplies KNX modules, communication stacks and software to other manufacturers, so its technology is found inside many devices of other brands. Installers know its interfaces as dependable tools for programming and commissioning KNX installations with ETS.",
+    "fr": "Weinzierl Engineering est une entreprise allemande basée à Burgkirchen an der Alz, en Bavière, qui développe, produit et commercialise des logiciels et du matériel pour la technique du bâtiment, avec KNX au cœur de son activité. Sa gamme couvre les appareils système sur lesquels repose toute installation KNX — interfaces USB et IP, routeurs IP et coupleurs de ligne — ainsi que des passerelles qui ouvrent le bus KNX à d'autres systèmes, des actionneurs et des boutons-poussoirs. Au-delà de ses propres produits, Weinzierl fournit des modules KNX, des piles de communication et des logiciels à d'autres fabricants : sa technologie se retrouve donc dans de nombreux appareils d'autres marques. Les installateurs connaissent ses interfaces comme des outils fiables pour programmer et mettre en service les installations KNX avec ETS.",
+    "ar": "Weinzierl Engineering شركة ألمانية مقرّها Burgkirchen an der Alz في بافاريا، تطوّر وتصنّع وتسوّق البرمجيات والعتاد لتقنيات أنظمة المباني، ويقع KNX في صميم نشاطها. تغطّي منتجاتها أجهزة النظام التي تعتمد عليها كل تركيبة KNX — واجهات USB وIP، وIP Routers، وLine Couplers — إلى جانب بوابات تربط ناقل KNX بأنظمة أخرى، ومشغّلات وأزرار ضغط. وإلى جانب منتجاتها الخاصة، تزوّد Weinzierl مصنّعين آخرين بوحدات KNX وبرمجيات الاتصال، لذلك توجد تقنيتها داخل أجهزة كثيرة من علامات أخرى. ويعرف المركّبون واجهاتها كأدوات موثوقة لبرمجة تركيبات KNX وتشغيلها باستخدام ETS."
+  }
+}

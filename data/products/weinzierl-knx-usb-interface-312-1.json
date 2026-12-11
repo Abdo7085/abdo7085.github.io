@@ -1,0 +1,81 @@
+{
+  "id": "weinzierl-knx-usb-interface-312-1",
+  "brand": "Weinzierl",
+  "technology": [
+    "KNX"
+  ],
+  "product_type": "USB Interface",
+  "installation": "DIN Rail mounting",
+  "title": {
+    "en": "Weinzierl KNX USB Interface 312.1",
+    "fr": "Interface USB KNX Weinzierl 312.1",
+    "ar": "واجهة KNX USB من Weinzierl 312.1"
+  },
+  "short_description": {
+    "en": "USB-C programming interface between a laptop and KNX.",
+    "fr": "Interface de programmation USB-C entre PC et KNX.",
+    "ar": "واجهة برمجة USB-C بين الحاسوب وKNX."
+  },
+  "description": {
+    "en": "The Weinzierl KNX USB Interface 312.1 is the link between a laptop and the KNX bus: the electrician plugs in a USB-C cable to program, test and adjust every KNX device in the home with ETS. It sits in the electrical panel and takes just one narrow module of space, so the programming point stays available for future changes without opening anything. It supports the long telegrams that make programming faster and are required for KNX Secure devices, and three coloured LEDs show at a glance whether the USB link and the bus are working. The USB side is electrically isolated from the KNX bus, protecting the laptop and the installation.",
+    "fr": "L'interface USB KNX Weinzierl 312.1 relie un ordinateur portable au bus KNX : l'électricien branche un câble USB-C pour programmer, tester et ajuster chaque appareil KNX de la maison avec ETS. Elle se place dans le tableau électrique et n'occupe qu'un seul module étroit, de sorte que le point de programmation reste disponible pour les modifications futures sans rien ouvrir. Elle prend en charge les télégrammes longs, qui accélèrent la programmation et sont nécessaires pour les appareils KNX Secure, et trois LEDs de couleur indiquent d'un coup d'œil si la liaison USB et le bus fonctionnent. Le côté USB est isolé électriquement du bus KNX, ce qui protège l'ordinateur et l'installation.",
+    "ar": "واجهة Weinzierl KNX USB 312.1 هي حلقة الوصل بين الحاسوب المحمول وناقل KNX: يوصل الكهربائي كابل USB-C ليبرمج ويختبر ويضبط كل أجهزة KNX في المنزل باستخدام ETS. تُركَّب في اللوحة الكهربائية ولا تشغل سوى وحدة واحدة ضيّقة، فتبقى نقطة البرمجة جاهزة لأي تعديل مستقبلي دون فتح أي شيء. تدعم الرسائل الطويلة التي تسرّع البرمجة وتلزم لأجهزة KNX Secure، وتُظهر ثلاثة مؤشرات LED ملوّنة بنظرة واحدة إن كان اتصال USB والناقل يعملان. والجانب الخاص بـ USB معزول كهربائياً عن ناقل KNX، مما يحمي الحاسوب والتركيبة."
+  },
+  "specs": {
+    "en": {
+      "Function": "USB data interface between PC/laptop and KNX TP bus",
+      "USB connector": "USB-C, galvanically isolated from the bus (cable max. 5 m)",
+      "KNX connector": "KNX TP bus terminal (red/black)",
+      "Long frames": "Supported (max. APDU 233), needed for KNX Secure",
+      "Interface protocol": "HID / cEMI, BAOS V2 object server",
+      "Supply": "USB < 15 mA, KNX < 3 mA (no external supply)",
+      "Indicators": "3 multicolour LEDs (KNX, Mode, USB)",
+      "Mounting": "DIN rail, 1 module (18 mm)",
+      "Weight": "Approx. 40 g",
+      "Operating temperature": "-5 to +45 °C",
+      "Protection": "IP20",
+      "ETS compatibility": "ETS5 / ETS6"
+    },
+    "fr": {
+      "Fonction": "Interface de données USB entre PC/portable et bus KNX TP",
+      "Connecteur USB": "USB-C, isolé galvaniquement du bus (câble max. 5 m)",
+      "Connecteur KNX": "Borne bus KNX TP (rouge/noir)",
+      "Télégrammes longs": "Pris en charge (APDU max. 233), nécessaires pour KNX Secure",
+      "Protocole d'interface": "HID / cEMI, serveur d'objets BAOS V2",
+      "Alimentation": "USB < 15 mA, KNX < 3 mA (sans alimentation externe)",
+      "Voyants": "3 LEDs multicolores (KNX, Mode, USB)",
+      "Montage": "Rail DIN, 1 module (18 mm)",
+      "Poids": "Env. 40 g",
+      "Température de fonctionnement": "-5 à +45 °C",
+      "Protection": "IP20",
+      "Compatibilité ETS": "ETS5 / ETS6"
+    },
+    "ar": {
+      "الوظيفة": "واجهة بيانات USB بين الحاسوب وناقل KNX TP",
+      "منفذ USB": "USB-C، معزول كهربائياً عن الناقل (كابل حتى 5 م)",
+      "منفذ KNX": "طرف ناقل KNX TP (أحمر/أسود)",
+      "Long frames": "مدعومة (APDU حتى 233)، لازمة لـ KNX Secure",
+      "بروتوكول الواجهة": "HID / cEMI، خادم كائنات BAOS V2",
+      "التغذية": "USB أقل من 15mA، KNX أقل من 3mA (دون مصدر خارجي)",
+      "المؤشرات": "3 مؤشرات LED متعددة الألوان (KNX، Mode، USB)",
+      "التركيب": "سكة DIN، وحدة واحدة (18 مم)",
+      "الوزن": "حوالي 40 غ",
+      "حرارة التشغيل": "من -5 إلى +45 °C",
+      "الحماية": "IP20",
+      "توافق ETS": "ETS5 / ETS6"
+    }
+  },
+  "images": [
+    "weinzierl-knx-usb-interface-312-1.png"
+  ],
+  "files": [
+    {
+      "name": "Datasheet (PDF)",
+      "url": "https://weinzierl.de/images/products/312.1/downloads/weinzierl-312-1-knx-usb-interface-5501-datasheet-en.pdf"
+    },
+    {
+      "name": "Product Manual (PDF)",
+      "url": "https://weinzierl.de/images/products/312.1/downloads/weinzierl-312-1-knx-usb-interface-5501-manual-en.pdf"
+    }
+  ]
+}

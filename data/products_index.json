@@ -1406,6 +1406,32 @@
     }
   },
   {
+    "id": "weinzierl-knx-usb-interface-312-1",
+    "brand": "Weinzierl",
+    "technology": [
+      "KNX"
+    ],
+    "product_type": "USB Interface",
+    "installation": "DIN Rail mounting",
+    "title": {
+      "en": "Weinzierl KNX USB Interface 312.1",
+      "fr": "Interface USB KNX Weinzierl 312.1",
+      "ar": "واجهة KNX USB من Weinzierl 312.1"
+    },
+    "short_description": {
+      "en": "USB-C programming interface between a laptop and KNX.",
+      "fr": "Interface de programmation USB-C entre PC et KNX.",
+      "ar": "واجهة برمجة USB-C بين الحاسوب وKNX."
+    },
+    "category": "system",
+    "image": {
+      "src": "/assets/products/weinzierl-knx-usb-interface-312-1-331.webp",
+      "srcset": "/assets/products/weinzierl-knx-usb-interface-312-1-331.webp 331w",
+      "width": 331,
+      "height": 648
+    }
+  },
+  {
     "id": "zennio-bin-t-2x",
     "brand": "Zennio",
     "technology": [

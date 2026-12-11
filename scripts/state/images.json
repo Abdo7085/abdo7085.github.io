@@ -199,6 +199,10 @@
   "fp": "de807e73633ac426f2bab9f5348e1880825c43c8:8f1c548d8227",
   "out": "assets/og/products/sonoff-zbmini-extreme-l2.jpg"
  },
+ "og/products/weinzierl-knx-usb-interface-312-1": {
+  "fp": "6757be2f0314ddc4f32f9779c0f735d8b181c816:8f1c548d8227",
+  "out": "assets/og/products/weinzierl-knx-usb-interface-312-1.jpg"
+ },
  "og/products/zennio-bin-t-2x": {
   "fp": "41dcf99df847f5528e00e1f38b2b845986c1f6a4:8f1c548d8227",
   "out": "assets/og/products/zennio-bin-t-2x.jpg"
@@ -2378,6 +2382,16 @@
     "/assets/products/sonoff-zbmini-extreme-1130.webp",
     1130,
     956
+   ]
+  ]
+ },
+ "products/weinzierl-knx-usb-interface-312-1.png": {
+  "fp": "6757be2f0314ddc4f32f9779c0f735d8b181c816:15da7822039a",
+  "variants": [
+   [
+    "/assets/products/weinzierl-knx-usb-interface-312-1-331.webp",
+    331,
+    648
    ]
   ]
  },

@@ -147,5 +147,23 @@
     ],
     "country_of_origin": "China",
     "product_count": 1
+  },
+  {
+    "id": "weinzierl",
+    "brand": "Weinzierl",
+    "tagline": {
+      "en": "KNX interfaces, gateways and system devices, developed and made in Germany.",
+      "fr": "Interfaces, passerelles et appareils système KNX, développés et fabriqués en Allemagne.",
+      "ar": "واجهات وبوابات وأجهزة نظام KNX، تطوير وتصنيع ألماني."
+    },
+    "logo": "/assets/brands/weinzierl.svg",
+    "tech_focus": [
+      "KNX"
+    ],
+    "category_focus": [
+      "system"
+    ],
+    "country_of_origin": "Germany",
+    "product_count": 1
   }
 ]
