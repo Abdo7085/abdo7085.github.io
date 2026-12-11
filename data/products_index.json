@@ -264,6 +264,32 @@
     }
   },
   {
+    "id": "eae-knx-pd100-presence-sensor",
+    "brand": "EAE Technology",
+    "technology": [
+      "KNX"
+    ],
+    "product_type": "Sensor",
+    "installation": "Ceiling mounting",
+    "title": {
+      "en": "EAE PD100 KNX Presence and Light Sensor",
+      "fr": "Détecteur de présence et de luminosité KNX EAE PD100",
+      "ar": "حساس الحضور والإضاءة KNX من EAE PD100"
+    },
+    "short_description": {
+      "en": "Ceiling presence sensor with built-in light measurement.",
+      "fr": "Détecteur de présence au plafond avec mesure de luminosité.",
+      "ar": "حساس حضور للسقف مع قياس شدّة الإضاءة."
+    },
+    "category": "sensors",
+    "image": {
+      "src": "/assets/products/eae-knx-pd100-presence-sensor-756.webp",
+      "srcset": "/assets/products/eae-knx-pd100-presence-sensor-400.webp 400w, /assets/products/eae-knx-pd100-presence-sensor-756.webp 756w",
+      "width": 756,
+      "height": 543
+    }
+  },
+  {
     "id": "eae-knx-power-supply-ps640",
     "brand": "EAE Technology",
     "technology": [
@@ -391,6 +417,32 @@
       "srcset": "/assets/products/eae-knx-td4-touch-panel-400.webp 400w, /assets/products/eae-knx-td4-touch-panel-525.webp 525w",
       "width": 525,
       "height": 540
+    }
+  },
+  {
+    "id": "eae-knx-ud106-dimmer",
+    "brand": "EAE Technology",
+    "technology": [
+      "KNX"
+    ],
+    "product_type": "Dimmer",
+    "installation": "DIN Rail mounting",
+    "title": {
+      "en": "EAE UD106 KNX Universal Dimmer 6 × 300VA",
+      "fr": "Variateur universel KNX EAE UD106 6 × 300VA",
+      "ar": "ديمر KNX شامل EAE UD106 بـ 6 × 300VA"
+    },
+    "short_description": {
+      "en": "Six-channel universal dimmer for the electrical panel.",
+      "fr": "Variateur universel à six canaux pour le tableau.",
+      "ar": "ديمر شامل بستة مخارج للوحة الكهربائية."
+    },
+    "category": "dimming",
+    "image": {
+      "src": "/assets/products/eae-knx-ud106-dimmer-800.webp",
+      "srcset": "/assets/products/eae-knx-ud106-dimmer-400.webp 400w, /assets/products/eae-knx-ud106-dimmer-800.webp 800w, /assets/products/eae-knx-ud106-dimmer-1200.webp 1200w",
+      "width": 1200,
+      "height": 688
     }
   },
   {

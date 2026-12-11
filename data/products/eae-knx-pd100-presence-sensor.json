@@ -1,0 +1,82 @@
+{
+  "id": "eae-knx-pd100-presence-sensor",
+  "brand": "EAE Technology",
+  "technology": [
+    "KNX"
+  ],
+  "product_type": "Sensor",
+  "installation": "Ceiling mounting",
+  "title": {
+    "en": "EAE PD100 KNX Presence and Light Sensor",
+    "fr": "Détecteur de présence et de luminosité KNX EAE PD100",
+    "ar": "حساس الحضور والإضاءة KNX من EAE PD100"
+  },
+  "short_description": {
+    "en": "Ceiling presence sensor with built-in light measurement.",
+    "fr": "Détecteur de présence au plafond avec mesure de luminosité.",
+    "ar": "حساس حضور للسقف مع قياس شدّة الإضاءة."
+  },
+  "description": {
+    "en": "The EAE PD100 is a ceiling sensor that notices when someone is in the room — even a person sitting still at a desk — and switches the lights on and off by itself. Its built-in light sensor measures the daylight, so the lights only come on when the room is actually dark and can be dimmed to keep the brightness steady through the day. A separate channel can run the air-conditioning or ventilation only while the room is occupied, which saves energy in offices, corridors, meeting rooms and homes. Several sensors can work together to cover a large space, and it takes its power from the KNX line, so no extra supply is needed. It comes in a flush version for false ceilings and a surface version for solid ceilings.",
+    "fr": "L'EAE PD100 est un détecteur de plafond qui repère la présence d'une personne dans la pièce — même assise immobile à un bureau — et allume ou éteint l'éclairage tout seul. Son capteur de luminosité intégré mesure la lumière du jour : l'éclairage ne s'allume que si la pièce est vraiment sombre et peut être varié pour garder une luminosité constante tout au long de la journée. Un canal séparé peut piloter la climatisation ou la ventilation uniquement quand la pièce est occupée, ce qui économise l'énergie dans les bureaux, couloirs, salles de réunion et maisons. Plusieurs détecteurs peuvent travailler ensemble pour couvrir un grand espace, et il est alimenté par la ligne KNX, sans alimentation supplémentaire. Il existe en version encastrée pour faux plafond et en version en saillie pour plafond plein.",
+    "ar": "EAE PD100 حساس يُركَّب في السقف يكتشف وجود شخص في الغرفة — حتى لو كان جالساً دون حركة أمام مكتب — ويشغّل الإنارة ويطفئها تلقائياً. يقيس حساس الضوء المدمج فيه ضوء النهار، فلا تشتعل الإنارة إلا إذا كانت الغرفة مظلمة فعلاً، ويمكن تعتيمها للحفاظ على إضاءة ثابتة طوال اليوم. ومخرج مستقل يمكنه تشغيل التكييف أو التهوية فقط أثناء وجود أشخاص، مما يوفّر الطاقة في المكاتب والممرات وقاعات الاجتماعات والمنازل. يمكن لعدّة حساسات أن تعمل معاً لتغطية مساحة كبيرة، ويتغذّى من خط KNX دون حاجة لمصدر إضافي. يتوفّر بنسخة مدمجة للسقف المستعار ونسخة سطحية للسقف العادي."
+  },
+  "specs": {
+    "en": {
+      "Sensor type": "Passive infrared (PIR) presence + brightness sensor",
+      "Detection angle": "360°",
+      "Detection range (2.5 m height)": "Seated person 6 m, walking person 7 m",
+      "Detection range (3 m height)": "Seated person 6.5 m, walking person 8 m",
+      "Mounting height": "2.5–5 m (ceiling)",
+      "Light level": "1–1000 lux",
+      "Channels": "Lighting (up to 4 groups, constant light), presence, HVAC",
+      "Parallel operation": "Master/Master, Master/Slave",
+      "Versions": "Flush mounted or surface mounted",
+      "Supply": "KNX bus, 21–30 V DC, < 10 mA",
+      "Protection": "IP20 (IP44 optional, surface version)",
+      "Colour": "White"
+    },
+    "fr": {
+      "Type de capteur": "Détecteur de présence infrarouge passif (PIR) + capteur de luminosité",
+      "Angle de détection": "360°",
+      "Portée de détection (hauteur 2,5 m)": "Personne assise 6 m, personne en marche 7 m",
+      "Portée de détection (hauteur 3 m)": "Personne assise 6,5 m, personne en marche 8 m",
+      "Hauteur de montage": "2,5–5 m (plafond)",
+      "Niveau de luminosité": "1–1000 lux",
+      "Canaux": "Éclairage (jusqu'à 4 groupes, lumière constante), présence, CVC",
+      "Fonctionnement parallèle": "Maître/Maître, Maître/Esclave",
+      "Versions": "Encastrée ou en saillie",
+      "Alimentation": "Bus KNX, 21–30 V DC, < 10 mA",
+      "Protection": "IP20 (IP44 en option, version en saillie)",
+      "Couleur": "Blanc"
+    },
+    "ar": {
+      "نوع الحساس": "حساس حضور بالأشعة تحت الحمراء (PIR) + حساس شدّة الإضاءة",
+      "زاوية الكشف": "360°",
+      "مدى الكشف (ارتفاع 2.5 م)": "شخص جالس 6 م، شخص يمشي 7 م",
+      "مدى الكشف (ارتفاع 3 م)": "شخص جالس 6.5 م، شخص يمشي 8 م",
+      "ارتفاع التركيب": "2.5–5 م (السقف)",
+      "شدّة الإضاءة": "1–1000 lux",
+      "المخارج": "الإنارة (حتى 4 مجموعات، إضاءة ثابتة)، الحضور، التكييف والتهوية",
+      "التشغيل المتوازي": "Master/Master، Master/Slave",
+      "النسخ": "مدمجة أو سطحية",
+      "التغذية": "ناقل KNX، 21–30V DC، أقل من 10mA",
+      "الحماية": "IP20 (IP44 اختياري للنسخة السطحية)",
+      "اللون": "أبيض"
+    }
+  },
+  "images": [
+    "eae-knx-pd100-presence-sensor.png",
+    "eae-knx-pd100-presence-sensor-2.png"
+  ],
+  "files": [
+    {
+      "name": "Datasheet (PDF)",
+      "url": "https://www.eaetechnology.com/upload/dosyalar/Datasheet-PD100-MD100-R3.2.pdf"
+    },
+    {
+      "name": "Product Manual (PDF)",
+      "url": "https://www.eaetechnology.com/upload/dosyalar/Product-Manual-XD100-MD-PD-CD-HD.pdf"
+    }
+  ]
+}

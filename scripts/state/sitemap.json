@@ -16,8 +16,8 @@
   "lastmod": "2026-07-25"
  },
  "brand:eae-technology": {
-  "hash": "1ed22224d3f88f58",
-  "lastmod": "2026-07-25"
+  "hash": "bd0033d8eac24066",
+  "lastmod": "2026-12-11"
  },
  "brand:reyee": {
   "hash": "e4a3d7d5f3b092ec",
@@ -44,11 +44,11 @@
   "lastmod": "2026-12-11"
  },
  "page:brands.html": {
-  "hash": "c40b6fbf44707428",
+  "hash": "6174a0e896625a22",
   "lastmod": "2026-12-11"
  },
  "page:index.html": {
-  "hash": "ddd00104435bdcb4",
+  "hash": "0c89e5bc60f29bd3",
   "lastmod": "2026-12-11"
  },
  "page:previous-work.html": {
@@ -56,11 +56,11 @@
   "lastmod": "2026-12-11"
  },
  "page:products.html": {
-  "hash": "83a13fb76958f73f",
+  "hash": "f78addf1c80fe008",
   "lastmod": "2026-12-11"
  },
  "page:protocols.html": {
-  "hash": "fc290cc198f633ca",
+  "hash": "64829dcb36b21a09",
   "lastmod": "2026-12-11"
  },
  "product:dahua-vth2421fb-fw-ip-indoor-monitor": {
@@ -103,6 +103,10 @@
   "hash": "c289548d8eec8db9",
   "lastmod": "2026-11-15"
  },
+ "product:eae-knx-pd100-presence-sensor": {
+  "hash": "75943619876a8be3",
+  "lastmod": "2026-12-11"
+ },
  "product:eae-knx-power-supply-ps640": {
   "hash": "cb7eb3f4cb8a3753",
   "lastmod": "2026-11-15"
@@ -122,6 +126,10 @@
  "product:eae-knx-td4-touch-panel": {
   "hash": "0d1331439e4ce045",
   "lastmod": "2026-11-15"
+ },
+ "product:eae-knx-ud106-dimmer": {
+  "hash": "5ecb13ce01228a00",
+  "lastmod": "2026-12-11"
  },
  "product:eae-knx-ui108-universal-interface": {
   "hash": "1f6724e4fdcf4cf4",
@@ -412,8 +420,8 @@
   "lastmod": "2026-11-21"
  },
  "protocol:knx": {
-  "hash": "959e9c2c4ebaaf2b",
-  "lastmod": "2026-11-21"
+  "hash": "979e65b45451db89",
+  "lastmod": "2026-12-11"
  },
  "protocol:lan": {
   "hash": "eefb551f1cf35a40",

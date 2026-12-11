@@ -1,0 +1,88 @@
+{
+  "id": "eae-knx-ud106-dimmer",
+  "brand": "EAE Technology",
+  "technology": [
+    "KNX"
+  ],
+  "product_type": "Dimmer",
+  "installation": "DIN Rail mounting",
+  "title": {
+    "en": "EAE UD106 KNX Universal Dimmer 6 × 300VA",
+    "fr": "Variateur universel KNX EAE UD106 6 × 300VA",
+    "ar": "ديمر KNX شامل EAE UD106 بـ 6 × 300VA"
+  },
+  "short_description": {
+    "en": "Six-channel universal dimmer for the electrical panel.",
+    "fr": "Variateur universel à six canaux pour le tableau.",
+    "ar": "ديمر شامل بستة مخارج للوحة الكهربائية."
+  },
+  "description": {
+    "en": "The EAE UD106 dims six separate lighting circuits from the electrical panel, so every room can have soft, adjustable light instead of simple on and off. Each channel handles up to 300 VA and works with dimmable LED lamps, halogen lamps and transformers, and two or three neighbouring channels can be joined when one circuit needs more power. Lights can follow scenes, a timed staircase mode or a forced setting, and the device reports faults such as a short circuit, overload or overheating instead of failing silently. A push button on the front of each channel lets the electrician test the lights by hand before any programming is done.",
+    "fr": "L'EAE UD106 fait varier six circuits d'éclairage distincts depuis le tableau électrique, pour que chaque pièce profite d'une lumière douce et réglable au lieu d'un simple marche/arrêt. Chaque canal accepte jusqu'à 300 VA et fonctionne avec les lampes LED à variation, les halogènes et les transformateurs ; deux ou trois canaux voisins peuvent être réunis lorsqu'un circuit demande plus de puissance. L'éclairage peut suivre des scènes, une minuterie d'escalier ou une commande forcée, et l'appareil signale les défauts — court-circuit, surcharge ou surchauffe — au lieu de tomber en panne sans prévenir. Un bouton en façade sur chaque canal permet à l'électricien de tester les lumières à la main avant toute programmation.",
+    "ar": "يتحكّم EAE UD106 في شدّة ستّ دوائر إنارة منفصلة من اللوحة الكهربائية، فتحصل كل غرفة على إضاءة هادئة قابلة للضبط بدل التشغيل والإطفاء فقط. يتحمّل كل مخرج حتى 300VA ويعمل مع مصابيح LED القابلة للتعتيم ومصابيح الهالوجين والمحوّلات، ويمكن دمج مخرجين أو ثلاثة متجاورة عندما تحتاج دائرة واحدة قدرة أكبر. يمكن ربط الإنارة بسيناريوهات أو بمؤقّت للدرج أو بتشغيل إجباري، ويُبلغ الجهاز عن الأعطال مثل الدارة القصيرة والحمل الزائد وارتفاع الحرارة بدل أن يتعطّل دون إنذار. وفي واجهته زر لكل مخرج يتيح للكهربائي تجربة الإنارة يدوياً قبل أي برمجة."
+  },
+  "specs": {
+    "en": {
+      "Channels": "6 independent dimming outputs (channels can be grouped)",
+      "Output power": "300 VA per channel",
+      "Loads": "Dimmable LED lamps 250 W, halogen/incandescent 300 W, inductive transformers 300 W, constant-voltage LED drivers 120 W (per channel)",
+      "Dimming method": "Phase dimming, leading and trailing edge",
+      "Minimum load": "9 W",
+      "Functions": "Scenes, staircase timer, forced operation, voltage measurement, fault detection",
+      "Fault detection": "Load error, short circuit, over-current, over/under-voltage, overheating",
+      "Mains supply": "185–300 V AC, 50 Hz",
+      "KNX supply": "21–30 V DC, < 10 mA",
+      "Manual operation": "Push button per channel",
+      "Mounting": "DIN rail, 10 modules (180 × 90 × 66 mm)",
+      "Protection": "IP20",
+      "Programming": "ETS5 or higher"
+    },
+    "fr": {
+      "Canaux": "6 sorties de variation indépendantes (regroupables)",
+      "Puissance de sortie": "300 VA par canal",
+      "Charges": "Lampes LED à variation 250 W, halogène/incandescence 300 W, transformateurs inductifs 300 W, drivers LED tension constante 120 W (par canal)",
+      "Mode de variation": "Coupure de phase, début et fin de phase",
+      "Charge minimale": "9 W",
+      "Fonctions": "Scènes, minuterie d'escalier, commande forcée, mesure de tension, détection de défauts",
+      "Détection de défauts": "Défaut de charge, court-circuit, surintensité, sur/sous-tension, surchauffe",
+      "Alimentation secteur": "185–300 V AC, 50 Hz",
+      "Alimentation KNX": "21–30 V DC, < 10 mA",
+      "Commande manuelle": "Bouton-poussoir par canal",
+      "Montage": "Rail DIN, 10 modules (180 × 90 × 66 mm)",
+      "Protection": "IP20",
+      "Programmation": "ETS5 ou supérieur"
+    },
+    "ar": {
+      "المخارج": "6 مخارج تعتيم مستقلة (قابلة للدمج)",
+      "قدرة المخرج": "300VA لكل مخرج",
+      "الأحمال": "مصابيح LED قابلة للتعتيم 250W، هالوجين/متوهّجة 300W، محوّلات حثّية 300W، مشغّلات LED بجهد ثابت 120W (لكل مخرج)",
+      "طريقة التعتيم": "قطع الطور، leading و trailing edge",
+      "أدنى حمل": "9W",
+      "الوظائف": "سيناريوهات، مؤقّت الدرج، تشغيل إجباري، قياس الجهد، كشف الأعطال",
+      "كشف الأعطال": "خلل في الحمل، دارة قصيرة، تيار زائد، جهد مرتفع/منخفض، ارتفاع الحرارة",
+      "تغذية الشبكة": "185–300V AC، 50Hz",
+      "تغذية KNX": "21–30V DC، أقل من 10mA",
+      "التشغيل اليدوي": "زر لكل مخرج",
+      "التركيب": "سكة DIN، 10 وحدات (180 × 90 × 66 مم)",
+      "الحماية": "IP20",
+      "البرمجة": "ETS5 أو أحدث"
+    }
+  },
+  "images": [
+    "eae-knx-ud106-dimmer.png"
+  ],
+  "files": [
+    {
+      "name": "Datasheet (PDF)",
+      "url": "https://www.eaetechnology.com/upload/dosyalar/Datasheet-UD106-R3.1_2.pdf"
+    },
+    {
+      "name": "Product Manual (PDF)",
+      "url": "https://www.eaetechnology.com/upload/dosyalar/Product_Manual_UD106_R1.8_2.pdf"
+    },
+    {
+      "name": "Installation Manual (PDF)",
+      "url": "https://www.eaetechnology.com/upload/dosyalar/Installation-Manual-UD106-R3.1.pdf"
+    }
+  ]
+}

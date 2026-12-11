@@ -39,6 +39,10 @@
   "fp": "5f3c4401cd08c757765e8c365c256a0592f08c7d:8f1c548d8227",
   "out": "assets/og/products/eae-knx-oria-push-switches.jpg"
  },
+ "og/products/eae-knx-pd100-presence-sensor": {
+  "fp": "c43ea8a36ec5625c6377ea96f4197d122dbdeb74:8f1c548d8227",
+  "out": "assets/og/products/eae-knx-pd100-presence-sensor.jpg"
+ },
  "og/products/eae-knx-power-supply-ps640": {
   "fp": "0656a1d7359e4d1a12328a3dc16be548ee4ac417:8f1c548d8227",
   "out": "assets/og/products/eae-knx-power-supply-ps640.jpg"
@@ -58,6 +62,10 @@
  "og/products/eae-knx-td4-touch-panel": {
   "fp": "b92e4ea46a2700268d5288e78457f108b261ca81:8f1c548d8227",
   "out": "assets/og/products/eae-knx-td4-touch-panel.jpg"
+ },
+ "og/products/eae-knx-ud106-dimmer": {
+  "fp": "c7981a5ac34374d56ca103d825774663ff2f95f4:8f1c548d8227",
+  "out": "assets/og/products/eae-knx-ud106-dimmer.jpg"
  },
  "og/products/eae-knx-ui108-universal-interface": {
   "fp": "40884dfb952be0599544fee2f84c9c67f7ad4c71:8f1c548d8227",
@@ -778,6 +786,36 @@
    ]
   ]
  },
+ "products/eae-knx-pd100-presence-sensor-2.png": {
+  "fp": "beb8ded0c2cf48484d5d6cca362dfbe7192c5086:15da7822039a",
+  "variants": [
+   [
+    "/assets/products/eae-knx-pd100-presence-sensor-2-400.webp",
+    400,
+    356
+   ],
+   [
+    "/assets/products/eae-knx-pd100-presence-sensor-2-756.webp",
+    756,
+    673
+   ]
+  ]
+ },
+ "products/eae-knx-pd100-presence-sensor.png": {
+  "fp": "c43ea8a36ec5625c6377ea96f4197d122dbdeb74:15da7822039a",
+  "variants": [
+   [
+    "/assets/products/eae-knx-pd100-presence-sensor-400.webp",
+    400,
+    287
+   ],
+   [
+    "/assets/products/eae-knx-pd100-presence-sensor-756.webp",
+    756,
+    543
+   ]
+  ]
+ },
  "products/eae-knx-power-supply-ps640.png": {
   "fp": "0656a1d7359e4d1a12328a3dc16be548ee4ac417:15da7822039a",
   "variants": [
@@ -1100,6 +1138,26 @@
     "/assets/products/eae-knx-td4-touch-panel-525.webp",
     525,
     540
+   ]
+  ]
+ },
+ "products/eae-knx-ud106-dimmer.png": {
+  "fp": "c7981a5ac34374d56ca103d825774663ff2f95f4:15da7822039a",
+  "variants": [
+   [
+    "/assets/products/eae-knx-ud106-dimmer-400.webp",
+    400,
+    229
+   ],
+   [
+    "/assets/products/eae-knx-ud106-dimmer-800.webp",
+    800,
+    458
+   ],
+   [
+    "/assets/products/eae-knx-ud106-dimmer-1200.webp",
+    1200,
+    688
    ]
   ]
  },
